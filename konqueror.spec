@@ -156,6 +156,9 @@ This module contains plugins that interact with Konqueror.
 %{_datadir}/applications/org.kde.konqueror.desktop
 %{_datadir}/applications/kcm_speeddial.desktop
 %{_datadir}/applications/speeddial.desktop
+%{_datadir}/applications/kcm_konq_filetypes.desktop
+%{_datadir}/applications/kcm_permissions.desktop
+%{_datadir}/applications/permissions.desktop
 %{_datadir}/konqueror/webengine_dictionaries
 # = webarchive plugin =
 %{_bindir}/kcreatewebarchive
@@ -250,6 +253,7 @@ based on %{name}.
 %{_includedir}/KF6/konqsettings.h
 %{_includedir}/KF6/konqsettings_version.h
 %{_includedir}/KF6/libkonqsettings_export.h
+%{_includedir}/KF6/settingsmanager.h
 %{_includedir}/KF6/selectorinterface.h
 %{_libdir}/cmake/KF6Konq
 %{_libdir}/libKF6Konq.so
