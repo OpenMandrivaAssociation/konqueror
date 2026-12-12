@@ -262,7 +262,7 @@ based on %{name}.
 
 %install -a
 rm -f plugins.lang konqueror.lang
-for i in akregator_konqplugin autorefresh babelfish dirfilterplugin fsview imgalleryplugin kcmbookmarks kcmkonqhtml kcmkonq kcmperformance kfmclient kgetplugin khtmlsettingsplugin khtmltts kshellcmdplugin searchbarplugin uachangerplugin webarchiver kio6_bookmarks konqsidebar temporarysavedir kcontrol speeddial; do
+for i in akregator_konqplugin autorefresh babelfish dirfilterplugin fsview imgalleryplugin kcmbookmarks kcmkonqhtml kcmkonq kcm_konq_filetypes kcmperformance kfmclient kgetplugin khtmlsettingsplugin khtmltts kshellcmdplugin searchbarplugin uachangerplugin webarchiver kio6_bookmarks konqsidebar temporarysavedir kcontrol speeddial; do
 	%find_lang $i --with-html
 	cat $i.lang >>plugins.lang
 done
