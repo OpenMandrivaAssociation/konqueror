@@ -253,7 +253,6 @@ based on %{name}.
 %{_includedir}/KF6/konqsettings.h
 %{_includedir}/KF6/konqsettings_version.h
 %{_includedir}/KF6/libkonqsettings_export.h
-%{_includedir}/KF6/settingsmanager.h
 %{_includedir}/KF6/selectorinterface.h
 %{_libdir}/cmake/KF6Konq
 %{_libdir}/libKF6Konq.so
